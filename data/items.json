@@ -1,0 +1,10 @@
+[
+  {"id":1,"title":"Frontend курс","category":"courses","description":"HTML, CSS, JavaScript","price":100,"rating":4.5},
+  {"id":2,"title":"Backend курс","category":"courses","description":"Node.js, Express","price":120,"rating":4.7},
+  {"id":3,"title":"UI/UX дизайн","category":"design","description":"Figma","price":90,"rating":4.3},
+  {"id":4,"title":"React проект","category":"frontend","description":"SPA","price":150,"rating":4.8},
+  {"id":5,"title":"Landing Page","category":"frontend","description":"Верстка","price":80,"rating":4.2},
+  {"id":6,"title":"Photoshop","category":"design","description":"Графіка","price":70,"rating":4.1},
+  {"id":7,"title":"Python курс","category":"courses","description":"Основи","price":110,"rating":4.6},
+  {"id":8,"title":"Portfolio сайт","category":"frontend","description":"Сайт","price":95,"rating":4.4}
+]

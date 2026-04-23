@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Каталог</title>
+</head>
+<body>
+
+<h1>Каталог</h1>
+
+<input type="text" id="search" placeholder="Пошук...">
+
+<select id="category">
+<option value="all">Всі</option>
+<option value="frontend">Frontend</option>
+<option value="design">Design</option>
+<option value="courses">Courses</option>
+</select>
+
+<select id="sort">
+<option value="default">Без сортування</option>
+<option value="title">За назвою</option>
+<option value="price">За ціною</option>
+</select>
+
+<div id="status"></div>
+<div id="catalog"></div>
+
+<button id="loadMore">Показати ще</button>
+
+<script src="js/catalog.js"></script>
+</body>
+</html>
